@@ -1,6 +1,21 @@
 # KaushalID — India's Verified Digital Skill Passport Registry
 
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933?logo=nodedotjs&logoColor=white)
+![Tests](https://img.shields.io/badge/Tests-11%2F11_Passing-brightgreen)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 > **Tagline:** *Prove Your Skills. Build Your Identity. Earn Better.*
+
+## Table of Contents
+
+- [Executive Summary & Problem Solved](#-executive-summary--problem-solved)
+- [Architecture At A Glance](#-architecture-at-a-glance)
+- [Quick Start](#-quick-start)
+- [Instant Demo Personas](#-instant-demo-personas-one-click-navbar-switcher)
+- [Automated Integration Tests](#-automated-integration-tests)
+- [Repository Documentation Suite](#-repository-documentation-suite)
+- [Known Limitations & License](#-known-limitations--license)
 
 KaushalID is a production-ready, audited digital Skill Passport and skill-verification platform designed specifically for India's blue-collar and gig workforce (electricians, plumbers, carpenters, AC technicians, welders, painters, and other skilled craftsmen).
 
@@ -96,9 +111,17 @@ npm test
 ## 📂 Repository Documentation Suite
 
 For comprehensive deep dives into each system tier, refer to the audited documentation files:
-- 📐 [ARCHITECTURE.md](file:///c:/Users/HH/Desktop/Blue%20collar%20worker/ARCHITECTURE.md) — System architecture, sequence flows, state machines, and data pipelines.
-- 🗄️ [DATABASE_SCHEMA.md](file:///c:/Users/HH/Desktop/Blue%20collar%20worker/DATABASE_SCHEMA.md) — Schemas, indexes, relationships, and migration rules.
-- 🛡️ [SECURITY.md](file:///c:/Users/HH/Desktop/Blue%20collar%20worker/SECURITY.md) — Threat models, authentication, role enforcement, and privacy protection.
-- 🧪 [TESTING.md](file:///c:/Users/HH/Desktop/Blue%20collar%20worker/TESTING.md) — Test suites, assertions, fixtures, and CI automation.
-- 🚀 [DEPLOYMENT.md](file:///c:/Users/HH/Desktop/Blue%20collar%20worker/DEPLOYMENT.md) — Production build, environment variables, reverse proxy, and Docker guide.
-- 🎓 [INTERVIEW_GUIDE.md](file:///c:/Users/HH/Desktop/Blue%20collar%20worker/INTERVIEW_GUIDE.md) — Technical mentor handbook for software engineering interviews.
+- 📐 [ARCHITECTURE.md](ARCHITECTURE.md) — System architecture, sequence flows, state machines, and data pipelines.
+- 🗄️ [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md) — Schemas, indexes, relationships, and migration rules.
+- 🛡️ [SECURITY.md](SECURITY.md) — Threat models, authentication, role enforcement, and privacy protection.
+- 🧪 [TESTING.md](TESTING.md) — Test suites, assertions, fixtures, and CI automation.
+- 🚀 [DEPLOYMENT.md](DEPLOYMENT.md) — Production build, environment variables, reverse proxy, and Docker guide.
+- 🎓 [INTERVIEW_GUIDE.md](INTERVIEW_GUIDE.md) — Technical mentor handbook for software engineering interviews.
+
+---
+
+## ⚠️ Known Limitations & License
+
+- **Persistence Layer:** Active KaushalID backend (`server/`) uses an atomic JSON document store (`server/data/database.json`); migrating to managed PostgreSQL/MongoDB is recommended for multi-instance horizontal scaling.
+- **Legacy Prototype Directory:** An earlier `skillserve/` prototype remains archived in the repository; active development lives in `client/` and `server/`.
+- **License:** Licensed under the [MIT License](LICENSE).

@@ -162,7 +162,7 @@ router.post('/register', async (req, res) => {
   const { 
     name, 
     email, 
-    password = 'demo123', 
+    password, 
     role = 'worker', 
     city = 'Mumbai', 
     phone = '+91 90000 00000',
@@ -170,8 +170,11 @@ router.post('/register', async (req, res) => {
     companyName = 'Infrastructure Contractor'
   } = req.body;
 
-  if (!name || !email) {
-    return res.status(400).json({ error: 'Name and email are required.' });
+  if (!name || !email || !password) {
+    return res.status(400).json({ error: 'Name, email, and password are required.' });
+  }
+  if (typeof password !== 'string' || password.length < 6) {
+    return res.status(400).json({ error: 'Password must be at least 6 characters long.' });
   }
 
   // Security Rule: Public registration cannot create an administrator account
